@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="ATDA">
+  <defs>
+    <linearGradient id="bg192" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f3d2e" />
+      <stop offset="100%" stop-color="#2d7d58" />
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="44" fill="url(#bg192)" />
+  <circle cx="96" cy="76" r="42" fill="rgba(255,255,255,0.14)" />
+  <path d="M56 113c18-6 31-20 40-45 8 21 22 38 40 45-27 9-53 9-80 0Z" fill="#ffffff" />
+  <text x="96" y="153" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#ffffff">ATDA</text>
+</svg>
